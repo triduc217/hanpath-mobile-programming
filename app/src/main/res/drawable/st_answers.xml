@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hình dán HanPath: Hai bong bóng thoại. Sinh từ docs/design/stickers/stickers.py, không sửa tay. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <group android:scaleX="0.86" android:scaleY="0.86" android:pivotX="24" android:pivotY="24">
+    <path android:pathData="M20,6 H40 Q44,6 44,10 V22 Q44,26 40,26 H38 L39,31 L33,26 H20 Q16,26 16,22 V10 Q16,6 20,6 Z"
+        android:fillColor="#FFFCF2"
+        android:strokeColor="#FFFCF2"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path android:pathData="M8,17 H28 Q32,17 32,21 V33 Q32,37 28,37 H16 L10,42 L11,37 H8 Q4,37 4,33 V21 Q4,17 8,17 Z"
+        android:fillColor="#FFFCF2"
+        android:strokeColor="#FFFCF2"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path android:pathData="M20,6 H40 Q44,6 44,10 V22 Q44,26 40,26 H38 L39,31 L33,26 H20 Q16,26 16,22 V10 Q16,6 20,6 Z"
+        android:fillColor="#FFD60A"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path android:pathData="M8,17 H28 Q32,17 32,21 V33 Q32,37 28,37 H16 L10,42 L11,37 H8 Q4,37 4,33 V21 Q4,17 8,17 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path android:pathData="M10,24.5 L26,24.5"
+        android:strokeColor="#CFC8B8"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path android:pathData="M10,30 L21,30"
+        android:strokeColor="#CFC8B8"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+</vector>

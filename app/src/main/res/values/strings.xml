@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Toàn bộ chữ hiện trên giao diện (Bài 4–5: không viết cứng chữ trong code).
+  Code gọi bằng stringResource(R.string.xxx) trong Composable, hoặc trả về UiText.Res từ ViewModel.
+  %1$s, %2$s… là tham số (số câu, tên bài...). Nội dung học (từ vựng, ngữ pháp, giáo trình) là dữ liệu,
+  nằm trong assets/data và Curriculum.kt, không nằm ở đây.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">HanPath</string>
+
+    <!-- Thanh điều hướng -->
+    <string name="tab_today">Hôm nay</string>
+    <string name="tab_learn">Học</string>
+    <string name="tab_practice">Luyện</string>
+    <string name="tab_lookup">Tra cứu</string>
+    <string name="tab_progress">Tiến độ</string>
+
+    <!-- Nhãn dùng chung -->
+    <string name="common_unknown_error">Lỗi không rõ</string>
+    <string name="common_percent">%1$s phần trăm</string>
+    <string name="level_name">HSK %1$s</string>
+    <string name="level_name_7_9">HSK 7–9</string>
+    <string name="skill_read">Đọc</string>
+    <string name="skill_listen">Nghe</string>
+    <string name="skill_write">Viết</string>
+    <string name="skill_speak">Nói</string>
+    <string name="exam_skill_mixed">Tổng hợp</string>
+    <string name="grade_again">Sai</string>
+    <string name="grade_hard">Khó</string>
+    <string name="grade_good">Được</string>
+    <string name="grade_easy">Dễ</string>
+    <string name="theme_system">Theo máy</string>
+    <string name="theme_light">Sáng</string>
+    <string name="theme_dark">Tối</string>
+    <!-- Thứ trong tuần, bắt đầu từ Chủ nhật (khớp StudyStats.dayOfWeek) -->
+    <string-array name="weekdays_short">
+        <item>CN</item>
+        <item>T2</item>
+        <item>T3</item>
+        <item>T4</item>
+        <item>T5</item>
+        <item>T6</item>
+        <item>T7</item>
+    </string-array>
+
+    <!-- Các bước của bài giáo trình -->
+    <string name="step_vocab">Từ mới</string>
+    <string name="step_grammar">Ngữ pháp</string>
+    <string name="step_practice">Luyện tập</string>
+    <string name="step_test">Kiểm tra</string>
+    <string name="step_vocab_hint">Học bảng từ rồi đánh dấu đã thuộc</string>
+    <string name="step_grammar_hint">Đọc từng cấu trúc, ví dụ và tự kiểm tra</string>
+    <string name="step_practice_hint">Làm bài, xem đáp án mẫu</string>
+    <string name="step_test_hint">20 câu, đạt 80%% để mở bài sau</string>
+
+    <!-- Đề bài mặc định khi dữ liệu không ghi -->
+    <string name="exam_prompt_choice">Chọn đáp án đúng</string>
+    <string name="exam_prompt_true_false">Nghe rồi cho biết câu viết có giống câu nghe không</string>
+    <string name="exam_prompt_order">Sắp xếp thành câu đúng</string>
+    <string name="exam_prompt_type">Viết chữ Hán</string>
+
+    <!-- Lỗi tải thứ tự nét -->
+    <string name="stroke_error_offline">Cần kết nối mạng ở lần xem đầu tiên. Sau đó app lưu lại để xem offline.</string>
+    <string name="stroke_error_http">Máy chủ dữ liệu nét chữ trả lỗi %1$s.</string>
+    <string name="stroke_error_missing">Chưa có dữ liệu nét cho chữ này.</string>
+    <string name="stroke_error_timeout">Mạng chậm quá, chưa tải xong. Thử lại sau nhé.</string>
+
+    <!-- Phản hồi khi trả lời -->
+    <string name="word_feedback_correct">Đúng rồi! %1$s</string>
+    <string name="word_feedback_wrong">Chưa đúng. %1$s</string>
+    <string name="review_heard_nothing">Không nghe được gì.</string>
+    <string name="review_heard">Máy nghe được: %1$s</string>
+    <string name="detail_mature_suffix">" · thuộc lâu"</string>
+
+    <!-- Màn khởi động -->
+    <string name="app_hanpath">汉 HanPath</string>
+    <string name="app_dang_chuan_bi_10_969">Đang chuẩn bị 10.969 từ HSK cho lần đầu sử dụng…</string>
+    <string name="app_chua_chuan_bi_duoc_du">Chưa chuẩn bị được dữ liệu: %1$s</string>
+
+    <!-- Dùng chung -->
+    <string name="common_thu_lai">Thử lại</string>
+    <string name="common_quay_lai">Quay lại</string>
+    <string name="common_doc_cham">Đọc chậm %1$s</string>
+    <string name="common_phat_am">Phát âm %1$s</string>
+    <string name="common_dap_an_dung">Đáp án đúng</string>
+    <string name="common_dap_an_sai">Đáp án sai</string>
+    <string name="common_dang_chon">Đang chọn</string>
+    <string name="common_dang_tai">Đang tải…</string>
+    <string name="common_chu_nay_nghia_la_gi">Chữ này nghĩa là gì?</string>
+    <string name="common_bai">Bài %1$s</string>
+    <string name="common_the_x">Thẻ %1$s/%2$s</string>
+    <string name="common_truoc">Trước</string>
+    <string name="common_tiep">Tiếp</string>
+    <string name="common_cau_x">Câu %1$s/%2$s</string>
+    <string name="common_cau_tiep">Câu tiếp</string>
+    <string name="common_xem_ket_qua">Xem kết quả</string>
+    <string name="common_x_cau_dung">%1$s/%2$s câu đúng</string>
+    <string name="common_bai_x">Bài %1$s: %2$s</string>
+    <string name="common_xem_chi_tiet">Xem chi tiết %1$s</string>
+    <string name="common_on_tap">Ôn tập</string>
+    <string name="common_luyen_de">Luyện đề</string>
+    <string name="common_so_tay_tu">Sổ tay từ</string>
+    <string name="common_tu_da_hoc">từ đã học</string>
+    <string name="common_ngay_lien_tiep">ngày liên tiếp</string>
+    <string name="common_nghe_va_chon_chu_dung">Nghe và chọn chữ đúng</string>
+
+    <!-- Thứ tự nét và ô tập viết -->
+    <string name="stroke_thu_tu_net_chu">Thứ tự nét chữ %1$s, %2$s nét</string>
+    <string name="stroke_dang_tai_thu_tu_net">Đang tải thứ tự nét…</string>
+    <string name="stroke_chua_tai_duoc_thu_tu">Chưa tải được thứ tự nét</string>
+    <string name="stroke_net">%1$s nét</string>
+    <string name="stroke_xem_lai_thu_tu_net">Xem lại thứ tự nét</string>
+    <string name="stroke_o_tap_viet_chu_han">Ô tập viết chữ Hán, dùng ngón tay để viết</string>
+    <string name="stroke_xoa_net_cuoi">Xoá nét cuối</string>
+    <string name="stroke_viet_lai">Viết lại</string>
+    <string name="stroke_an_chu_mau">Ẩn chữ mẫu</string>
+    <string name="stroke_hien_chu_mau">Hiện chữ mẫu</string>
+
+    <!-- Linh vật Bao và lời chào (brutalism thân thiện) -->
+    <string name="mascot_wave">Gấu trúc Bao vẫy tay chào</string>
+    <string name="mascot_cheer">Gấu trúc Bao reo mừng</string>
+    <string name="mascot_oops">Gấu trúc Bao bối rối</string>
+    <string name="mascot_sleep">Gấu trúc Bao đang ngủ</string>
+    <string name="mascot_read">Gấu trúc Bao đang đọc sách</string>
+    <string name="greeting_morning">Chào buổi sáng</string>
+    <string name="greeting_noon">Chào buổi trưa</string>
+    <string name="greeting_afternoon">Chào buổi chiều</string>
+    <string name="greeting_evening">Chào buổi tối</string>
+    <string name="greeting_night">Khuya rồi đó</string>
+    <string name="greeting_with_name">%1$s, %2$s!</string>
+    <string name="today_goal_done">Xong mục tiêu hôm nay rồi, giỏi quá!</string>
+    <string name="today_goal_left">Còn %1$d từ nữa</string>
+    <string name="today_word_of_day">Từ của hôm nay</string>
+
+    <string name="settings_name_label">Bao nên gọi bạn là gì?</string>
+    <string name="settings_name_hint">Ví dụ: Đức Anh</string>
+
+    <!-- Màn kết quả -->
+    <string name="result_stars">Đạt %1$d trên 3 sao</string>
+    <string name="result_great">Tuyệt vời!</string>
+    <string name="result_good">Làm tốt lắm!</string>
+    <string name="result_try_again">Thêm chút nữa nhé</string>
+
+    <!-- Ảnh động thứ tự nét (Coil + Wikimedia Commons) -->
+    <string name="gif_title">Ảnh động thứ tự nét</string>
+    <string name="gif_description">Ảnh động thứ tự nét chữ %1$s</string>
+    <string name="gif_credit">Ảnh: Wikimedia Commons Stroke Order Project, giấy phép Creative Commons. Cần mạng ở lần xem đầu.</string>
+
+    <!-- Nhắc học hằng ngày (WorkManager + thông báo) -->
+    <string name="reminder_section">Nhắc học</string>
+    <string name="reminder_switch">Nhắc tôi học mỗi ngày</string>
+    <string name="reminder_time">Giờ nhắc: %1$s:00</string>
+    <string name="reminder_hint">Nếu hôm đó bạn chưa học, app gửi một thông báo vào giờ này.</string>
+    <string name="reminder_no_permission">Bạn chưa cho phép app gửi thông báo. Hãy bật trong Cài đặt của máy.</string>
+    <string name="reminder_channel_name">Nhắc học hằng ngày</string>
+    <string name="reminder_channel_description">Thông báo khi hôm nay bạn chưa học hoặc có thẻ đến hạn ôn.</string>
+    <string name="reminder_title">Đến giờ học tiếng Trung</string>
+    <string name="reminder_text_due">Có %1$d thẻ đang chờ ôn. Ôn vài phút để nhớ lâu hơn.</string>
+    <string name="reminder_text_new">Hôm nay bạn chưa học. Học 15 từ mới nhé!</string>
+
+    <!-- Thẻ từ và câu hỏi trắc nghiệm -->
+    <string name="word_doc_la">%1$s, đọc là %2$s</string>
+    <string name="word_an_thu_tu_net">Ẩn thứ tự nét</string>
+    <string name="word_xem_thu_tu_net">Xem thứ tự nét</string>
+    <string name="word_chon_chu_han_dung_nghia">Chọn chữ Hán đúng nghĩa</string>
+    <string name="word_bam_loa_de_nghe">Bấm loa để nghe</string>
+
+    <!-- Tab Học -->
+    <string name="learn_lo_trinh">Lộ trình HSK 1–3</string>
+    <string name="learn_9_bai_giao_trinh_hsk" formatted="false">9 bài giáo trình, đạt 80% bài kiểm tra để mở bài sau.</string>
+    <string name="learn_hsk">HSK %1$s</string>
+    <string name="learn_tu_vung_theo_cap">Từ vựng theo cấp</string>
+    <string name="learn_moi_bai_15_tu_xep">Mỗi bài 15 từ. Học xong, từ được đưa vào ôn tập.</string>
+    <string name="learn_mo_bai">Mở bài %1$s</string>
+    <string name="learn_chua_mo">Chưa mở</string>
+    <string name="learn_dat">Đạt %1$s%%</string>
+    <string name="learn_dang_hoc_4">Đang học %1$s/4</string>
+    <string name="learn_moi">Mới</string>
+    <string name="learn_dat_80_bai_de">Đạt 80%% bài %1$s để mở</string>
+    <string name="learn_tren_4_buoc">%1$s trên 4 bước</string>
+    <string name="learn_mo">Mở %1$s</string>
+    <string name="learn_x_tu_bai">%1$s/%2$s từ · %3$s bài</string>
+
+    <!-- Bài từ vựng -->
+    <string name="lesson_bai">%1$s · Bài %2$s</string>
+    <string name="lesson_da_het_bai_cua_cap">Bạn đã học hết cấp này!</string>
+    <string name="lesson_ban_da_di_het_danh">Bạn đã đi hết danh sách từ của %1$s.</string>
+    <string name="lesson_lam_bai_kiem_tra">Làm bài kiểm tra</string>
+    <string name="lesson_da_thuoc_kiem_tra_luon">Đã thuộc, kiểm tra luôn</string>
+    <string name="lesson_da_them_tu_vao">Đã thêm %1$s từ vào ôn tập 4 kỹ năng.</string>
+    <string name="lesson_cac_tu_nay_da_co">Các từ này đã có trong ôn tập.</string>
+    <string name="lesson_hoc_bai_tiep_theo">Học bài tiếp theo</string>
+    <string name="lesson_hoc_lai_bai_nay">Học lại bài này</string>
+    <string name="lesson_ve_danh_sach_bai">Về danh sách bài</string>
+
+    <!-- Cấp HSK -->
+    <string name="level_bai_tu_vung">Bài từ vựng (%1$s)</string>
+    <string name="level_ngu_phap">Ngữ pháp (%1$s)</string>
+    <string name="level_hoc_bai">Học bài %1$s</string>
+    <string name="level_nick_1">Mầm non</string>
+    <string name="level_nick_2">Đốt tre</string>
+    <string name="level_nick_3">Cánh diều</string>
+    <string name="level_nick_4">Ra khơi</string>
+    <string name="level_nick_5">Bảo tháp</string>
+    <string name="level_nick_6">Đỉnh núi</string>
+    <string name="level_nick_7">Vương miện</string>
+    <string name="level_tom_tat">%1$s từ · %2$s bài</string>
+    <string name="level_ring">Đã xong %1$s trên %2$s bài</string>
+    <string name="level_bat_dau_bai">Bắt đầu bài %1$s</string>
+    <string name="level_hoc_tiep_bai">Học tiếp bài %1$s</string>
+    <string name="level_on_lai">Ôn lại từ bài 1</string>
+    <string name="level_chang">Chặng %1$s · Bài %2$s–%3$s</string>
+    <string name="level_ban_o_day">Bạn ở đây</string>
+    <string name="level_node_current">Bài %1$s, bài học tiếp theo</string>
+    <string name="level_node_done">Bài %1$s, đã xong, đúng %2$s%%</string>
+    <string name="level_node_new">Bài %1$s, chưa học</string>
+    <string name="level_x_sao">%1$s trên 3 sao</string>
+    <string name="level_thu_gon">Thu gọn</string>
+    <string name="level_mo_nhom">Mở nhóm %1$s</string>
+
+    <!-- Bài giáo trình -->
+    <string name="unit_sau_bai_nay_ban_co">Sau bài này bạn có thể</string>
+    <string name="unit_luu_y_cho_nguoi_viet">Lưu ý cho người Việt</string>
+    <string name="unit_tu_moi">Từ mới (%1$s)</string>
+    <string name="unit_da_hoc_xong_tu_moi">Đã học xong từ mới · sang Ngữ pháp</string>
+    <string name="unit_da_hoc_xong_tu_moi_2">Đã học xong từ mới</string>
+    <string name="unit_da_hoc_xong_ngu_phap">Đã học xong ngữ pháp</string>
+    <string name="unit_diem_ngu_phap_x">Điểm ngữ pháp %1$s/%2$s</string>
+    <string name="unit_xong_ngu_phap">Xong ngữ pháp</string>
+    <string name="unit_tinh_huong">Tình huống</string>
+    <string name="unit_cong_thuc">Công thức</string>
+    <string name="unit_quy_tac">Quy tắc</string>
+    <string name="unit_so_voi_tieng_viet">So với tiếng Việt</string>
+    <string name="unit_loi_hay_gap">Lỗi hay gặp</string>
+    <string name="unit_vi_du">Ví dụ</string>
+    <string name="unit_ghi_nho">Ghi nhớ</string>
+    <string name="unit_tu_kiem_tra">Tự kiểm tra %1$s</string>
+    <string name="unit_da_lam_xong_bai_luyen">Đã làm xong bài luyện tập</string>
+    <string name="unit_hoi_thoai">Hội thoại</string>
+    <string name="unit_dich">Dịch</string>
+    <string name="unit_tra_loi">Trả lời</string>
+    <string name="unit_viet">Viết</string>
+    <string name="unit_khac">Khác</string>
+    <string name="unit_chu_de">Chủ đề: %1$s</string>
+    <string name="unit_goi_y">Gợi ý: %1$s</string>
+    <string name="unit_an_dap_an_mau">Ẩn đáp án mẫu</string>
+    <string name="unit_xem_dap_an_mau">Xem đáp án mẫu</string>
+    <string name="unit_dat">Đạt rồi!</string>
+    <string name="unit_chua_dat">Chưa đạt, thử lại nhé</string>
+    <string name="unit_x_cau_can">%1$s/%2$s câu (%3$s%%). Cần 80%% để mở bài sau.</string>
+    <string name="unit_sang_bai">Sang bài %1$s</string>
+    <string name="unit_lam_lai_bai_kiem_tra">Làm lại bài kiểm tra</string>
+    <string name="unit_nop_bai">Nộp bài</string>
+
+    <!-- Tab Tra cứu -->
+    <string name="lookup_chon_mot_tu">Chọn một từ</string>
+    <string name="lookup_chi_tiet_tu_se_hien">Chi tiết từ sẽ hiện ở đây: nghĩa, thứ tự nét, câu ví dụ.</string>
+    <string name="lookup_tra_cuu">Tra cứu</string>
+    <string name="lookup_mo_so_tay_tu">Mở sổ tay từ</string>
+    <string name="lookup_chu_han_pinyin_hoac_nghia">Chữ Hán, pinyin hoặc nghĩa tiếng Việt</string>
+    <string name="lookup_nihao_xin_chao">你好 · nihao · xin chào</string>
+    <string name="lookup_xoa_chu_da_go">Xoá chữ đã gõ</string>
+    <string name="lookup_tat_ca">Tất cả</string>
+    <string name="lookup_tra_tu_hsk_1_7">Tra từ HSK 1 → 7–9</string>
+    <string name="lookup_go_chu_han_pinyin_co">Gõ chữ Hán (学生), pinyin có hoặc không dấu (xuesheng) hay nghĩa tiếng Việt không cần dấu (hoc sinh).</string>
+    <string name="lookup_khong_thay_tu_nao">Bao chưa tìm thấy từ nào</string>
+    <string name="lookup_thu_go_ngan_hon_hoac">Thử gõ ngắn hơn, hoặc chọn \"Tất cả\" thay vì một cấp.</string>
+    <string name="lookup_hien_100_ket_qua_dau">Hiện 100 kết quả đầu</string>
+    <string name="lookup_ket_qua">%1$s kết quả</string>
+
+    <!-- Chi tiết từ -->
+    <string name="detail_chi_tiet_tu">Chi tiết từ</string>
+    <string name="detail_bo_khoi_so_tay">Bỏ khỏi sổ tay</string>
+    <string name="detail_luu_vao_so_tay">Lưu vào sổ tay</string>
+    <string name="detail_x_hoc_cung">%1$s (%2$s): %3$s — học cùng HanPath</string>
+    <string name="detail_chia_se_tu">Chia sẻ từ %1$s</string>
+    <string name="detail_chia_se_tu_2">Chia sẻ từ</string>
+    <string name="detail_khong_tim_thay_tu">Không tìm thấy từ</string>
+    <string name="detail_tu_nay_khong_co_trong">Từ này không có trong dữ liệu.</string>
+    <string name="detail_phon_the">Phồn thể: %1$s</string>
+    <string name="detail_cau_tao_chu">Cấu tạo chữ</string>
+    <string name="detail_bo_thu">Bộ thủ: %1$s</string>
+    <string name="detail_cau_tao">Cấu tạo: %1$s</string>
+    <string name="detail_thu_tu_net">Thứ tự nét</string>
+    <string name="detail_cau_vi_du">Câu ví dụ</string>
+    <string name="detail_tu_nay_chua_co_trong">Từ này chưa có trong ôn tập.</string>
+    <string name="detail_them_vao_on_tap">Thêm vào ôn tập</string>
+    <string name="detail_den_han">Đến hạn</string>
+    <string name="detail_hom_nay">Hôm nay</string>
+    <string name="detail_sau_ngay">Sau %1$s ngày</string>
+    <string name="detail_ghi_chu_trong_so_tay">Ghi chú trong sổ tay</string>
+    <string name="detail_ghi_chu_cua_ban">Ghi chú của bạn</string>
+    <string name="detail_luu_ghi_chu">Lưu ghi chú</string>
+    <string name="detail_tra_them_tren_mdbg">Tra thêm trên MDBG</string>
+
+    <!-- Luyện đề -->
+    <string name="exam_chua_co_cau_hoi">Chưa có câu hỏi</string>
+    <string name="exam_dang_de_nay_chua_co">Dạng đề này chưa có dữ liệu.</string>
+    <string name="exam_nghe_hoi_thoai">Nghe hội thoại</string>
+    <string name="exam_nghe">Phát lại</string>
+    <string name="exam_nghe_cham">Phát chậm</string>
+    <string name="exam_cau_cua_ban">Câu của bạn:</string>
+    <string name="exam_bam_tu_de_xep_vao">Bấm từ để xếp vào câu, bấm lại để bỏ ra:</string>
+    <string name="exam_go_chu_han">Gõ chữ Hán</string>
+    <string name="exam_dung_roi">Đúng rồi!</string>
+    <string name="exam_chua_dung_dap_an">Chưa đúng. Đáp án: %1$s</string>
+    <string name="exam_kiem_tra">Kiểm tra</string>
+    <string name="exam_bo">Bỏ %1$s</string>
+    <string name="exam_them">Thêm %1$s</string>
+    <string name="exam_ket_qua_da_duoc_luu">Kết quả đã được lưu vào Tiến độ.</string>
+    <string name="exam_xem_lai_cau_sai">Xem lại câu sai</string>
+    <string name="exam_dap_an">Đáp án: %1$s</string>
+    <string name="exam_lam_luot_moi">Làm lượt mới</string>
+    <string name="exam_ve_danh_sach_de">Về danh sách đề</string>
+
+    <!-- Tab Luyện -->
+    <string name="practice_chua_co_de">Chưa có đề</string>
+    <string name="practice_cap_nay_chua_co_dang">Cấp này chưa có dạng đề luyện.</string>
+    <string name="practice_moi_luot_10_cau_ngau">Mỗi lượt khoảng 10 câu, lần sau đổi câu khác.</string>
+    <string name="practice_lam_de">Làm đề %1$s</string>
+    <string name="practice_tot_nhat_x">Tốt nhất %1$s/%2$s</string>
+    <string name="practice_cau_trong_ngan_hang">%1$s câu</string>
+    <string name="practice_doc_bai">Đọc bài %1$s</string>
+    <string name="practice_chu_cau">%1$s chữ · %2$s câu</string>
+
+    <!-- Bài đọc -->
+    <string name="reading_bai_doc">Bài đọc</string>
+    <string name="reading_chu_giai">Chú giải</string>
+    <string name="reading_khong_tim_thay_bai_doc">Không tìm thấy bài đọc</string>
+    <string name="reading_bai_nay_khong_con_trong">Bài này không còn trong dữ liệu.</string>
+    <string name="reading_bam_vao_mot_cau_de">Bấm vào một câu để xem chú giải. Bật \"Chú giải\" để mở tất cả.</string>
+    <string name="reading_an_chu_giai">Ẩn chú giải</string>
+    <string name="reading_xem_chu_giai">Xem chú giải</string>
+
+    <!-- Sổ tay từ -->
+    <string name="bookmarks_so_tay_dang_trong">Sổ tay đang trống</string>
+    <string name="bookmarks_o_man_chi_tiet_tu">Ở màn chi tiết từ, bấm biểu tượng dấu trang để lưu từ vào đây.</string>
+    <string name="bookmarks_ghi_chu">Ghi chú: %1$s</string>
+    <string name="bookmarks_xoa_khoi_so_tay">Xoá %1$s khỏi sổ tay</string>
+
+    <!-- Tab Tiến độ và Cài đặt -->
+    <string name="progress_tien_do">Tiến độ</string>
+    <string name="progress_luot_tra_loi">lượt trả lời</string>
+    <string name="progress_tra_loi_dung">trả lời đúng</string>
+    <string name="progress_theo_cap">Theo cấp</string>
+    <string name="progress_x_tu">%1$s/%2$s từ</string>
+    <string name="progress_theo_ky_nang">Theo kỹ năng</string>
+    <string name="progress_chua_co_the_on_nao">Chưa có thẻ ôn nào. Học một bài từ vựng để bắt đầu.</string>
+    <string name="progress_tren_the_thuoc">%1$s trên %2$s thẻ thuộc lâu</string>
+    <string name="progress_x_the_thuoc_lau">%1$s/%2$s thẻ thuộc lâu (≥ 21 ngày)</string>
+    <string name="progress_luyen_de_gan_day">Luyện đề gần đây</string>
+    <string name="progress_tu_da_luu">%1$s từ đã lưu</string>
+    <string name="progress_xoa_toan_bo_tien_do">Xoá toàn bộ tiến độ</string>
+    <string name="progress_xoa_toan_bo_tien_do_2">Xoá toàn bộ tiến độ?</string>
+    <string name="progress_moi_the_on_tap_nhat">Mọi thẻ ôn tập, nhật ký ngày học, bài đã học và kết quả luyện đề sẽ bị xoá vĩnh viễn, không khôi phục được. Sổ tay từ được giữ lại.</string>
+    <string name="progress_xoa_tien_do">Xoá tiến độ</string>
+    <string name="progress_giu_lai">Giữ lại</string>
+    <string name="progress_giao_dien">Giao diện</string>
+    <string name="progress_hien_pinyin_tren_the_tu">Hiện pinyin trên thẻ từ</string>
+    <string name="progress_giong_doc">Giọng đọc</string>
+    <string name="progress_toc_do">Tốc độ: %1$s%%</string>
+    <string name="progress_giong_doc_tieng_trung_san">Tiếng Trung: sẵn sàng.</string>
+    <string name="progress_dang_khoi_dong_giong_doc">Đang khởi động…</string>
+    <string name="progress_may_chua_co_giong_doc">Máy chưa có giọng đọc tiếng Trung. Mở cài đặt để tải giọng zh-CN (từ HSK 1–2 vẫn có ghi âm người thật).</string>
+    <string name="progress_may_khong_co_dich_vu">Máy không có dịch vụ đọc văn bản (Text-to-speech).</string>
+    <string name="progress_nghe_thu">Nghe thử</string>
+    <string name="progress_cai_dat_giong_doc">Mở cài đặt máy</string>
+    <string name="progress_muc_tieu_moi_ngay">Mục tiêu mỗi ngày</string>
+    <string name="progress_tu_moi">%1$s từ mới</string>
+    <string name="progress_ky_nang_trong_phien_on">Kỹ năng trong phiên ôn</string>
+    <string name="progress_luon_giu_it_nhat_mot">Luôn giữ ít nhất một kỹ năng.</string>
+    <string name="progress_ve_ung_dung">Về ứng dụng</string>
+    <string name="progress_hanpath_android_do_an_mon">"HanPath Android — đồ án môn Phát triển ứng dụng cho thiết bị di động (IT4785E), ĐHBK Hà Nội. "</string>
+    <string name="progress_chuyen_tu_ban_web_hanpath">Chuyển từ bản web HanPath sang Kotlin + Jetpack Compose.</string>
+    <string name="progress_du_lieu_complete_hsk_vocabulary">"Dữ liệu: complete-hsk-vocabulary (MIT), đề cương HSK 3.0 (ivankra/hsk30), câu ví dụ chinese-example-sentences, "</string>
+    <string name="progress_thu_tu_net_hanzi_writer">"thứ tự nét hanzi-writer-data / Make Me a Hanzi (Arphic Public License), bài nghe QuizLingo (dùng có phép tác giả), "</string>
+    <string name="progress_hsk_trainer_gpl_3_0">hsk-trainer (GPL-3.0), ảnh động thứ tự nét của Wikimedia Commons Stroke Order Project (Creative Commons), ảnh minh hoạ từ vựng của OpenMoji, dự án hình biểu tượng nguồn mở (openmoji.org, CC BY-SA 4.0).</string>
+
+    <!-- Ôn tập -->
+    <string name="review_doc_to_tu_nay">Đọc to từ này</string>
+    <string name="review_may_chua_co_ung_dung">Máy chưa có ứng dụng nhận dạng giọng nói. Hãy tự nghe và tự chấm.</string>
+    <string name="review_dang_chuan_bi_the_on">Đang chuẩn bị thẻ ôn…</string>
+    <string name="review_chua_co_the_nao_den">Hết thẻ cần ôn rồi</string>
+    <string name="review_hoc_them_bai_tu_vung">Học thêm bài từ vựng để có thẻ ôn. Thẻ đã ôn sẽ quay lại đúng lúc bạn sắp quên.</string>
+    <string name="review_di_hoc_bai_moi">Đi học bài mới</string>
+    <string name="review_viet_chu_han_cua_tu">Viết chữ Hán của từ:</string>
+    <string name="review_bam_roi_noi">Bấm rồi nói</string>
+    <string name="review_ban_nho_tu_nay_the">Bạn nhớ từ này thế nào?</string>
+    <string name="review_xem_dap_an">Xem đáp án</string>
+    <string name="review_bo_qua_noi_tu_cham">Bỏ qua nói, tự chấm</string>
+    <string name="review_xong_phien_on">Xong phiên ôn!</string>
+    <string name="review_da_on_the_nho">Đã ôn %1$s thẻ, nhớ đúng %2$s.</string>
+    <string name="review_on_tiep_neu_con_the">Ôn tiếp nếu còn thẻ</string>
+    <string name="review_ve_man_hinh_truoc">Về màn hình trước</string>
+
+    <!-- Tab Hôm nay -->
+    <string name="today_nghe_doc_viet_theo_dang">Nghe, đọc, viết theo dạng đề HSK</string>
+    <string name="today_tra_tu">Tra từ</string>
+    <string name="today_chu_han_pinyin_hoac_tieng">Chữ Hán, pinyin hoặc tiếng Việt</string>
+    <string name="today_so_tay">Sổ tay</string>
+    <string name="today_tu_ban_da_danh_dau">Từ bạn đã đánh dấu</string>
+    <string name="today_hom_nay_hoc_gi">Hôm nay học gì?</string>
+    <string name="today_luot_on_hom_nay">lượt ôn hôm nay</string>
+    <string name="today_hoc_bai_tu_vung_tiep">Học bài từ vựng tiếp theo</string>
+    <string name="today_muc_tieu_tu_moi_hom">Từ mới hôm nay</string>
+    <string name="today_tren_tu">%1$s trên %2$s từ</string>
+    <string name="today_loi_tat">Lối tắt</string>
+    <string name="today_on_dung_luc_giup_nho">Ôn đúng lúc, nhớ lâu hơn.</string>
+    <string name="today_tu_vung_hsk_bai">Từ vựng HSK %1$s · bài %2$s</string>
+    <string name="today_khong_co_the_nao_den">Không có thẻ cần ôn. Học tiếp nhé.</string>
+    <string name="today_hoc_tiep">Học tiếp</string>
+    <string name="today_luot_on_7_ngay_qua">Lượt ôn 7 ngày qua</string>
+    <string name="today_bieu_do_luot_on_7">Biểu đồ lượt ôn 7 ngày. %1$s</string>
+
+    <!-- Bản 1.3: hình dán thay emoji, bố cục mới, đề tổng hợp -->
+    <string name="common_x_tren_y">%1$d/%2$d</string>
+    <string name="common_da_xong">Đã xong</string>
+    <string name="unit_cau_sai">Cách nói sai</string>
+    <string name="unit_cau_dung">Cách nói đúng</string>
+    <string name="review_heard_ok">Máy nghe được: %1$s. Khớp rồi!</string>
+    <string name="today_co_x_the_can_on">Có %1$d thẻ cần ôn hôm nay.</string>
+    <string name="today_on_x_the">Ôn %1$d thẻ</string>
+    <string name="today_bat_dau_on">Bắt đầu ôn</string>
+    <string name="learn_da_dat">đã đạt</string>
+    <string name="learn_dang_mo">đang mở</string>
+    <string name="practice_luyen_thi">Luyện thi</string>
+    <string name="practice_de_tong_hop">Đề tổng hợp</string>
+    <string name="practice_de_tong_hop_mo_ta" tools:ignore="PluralsCandidate">Khoảng %1$d câu · Nghe → Đọc → Viết</string>
+    <string name="practice_lam_de_tong_hop">Làm đề tổng hợp</string>
+    <string name="practice_x_dang" tools:ignore="PluralsCandidate">%1$d dạng</string>
+    <string name="practice_x_bai" tools:ignore="PluralsCandidate">%1$d bài</string>
+    <string name="practice_bai_doc_phan_cap">Bài đọc</string>
+    <string name="practice_xem_ca_x_bai" tools:ignore="PluralsCandidate">Xem cả %1$d bài</string>
+    <string name="practice_thu_gon">Thu gọn</string>
+    <string name="practice_x_doan_x_cau" tools:ignore="PluralsCandidate">%1$d đoạn, %2$d câu hỏi</string>
+    <string name="exam_phan_x">Phần %1$s</string>
+    <string name="exam_nghe_cau_hoi">Nghe câu hỏi</string>
+    <string name="exam_cau_x_cua_doan" tools:ignore="PluralsCandidate">Câu %1$d/%2$d của đoạn này</string>
+    <string name="exam_nghe_lai_doan">Nghe lại đoạn hội thoại</string>
+    <string name="exam_loi_thoai">Lời thoại</string>
+    <string name="exam_chu_thieu_bo_phan">chữ bị che, chỉ còn phần %1$s</string>
+    <string name="exam_diem_theo_phan">Điểm theo phần</string>
+    <string name="exam_giong_cau_nghe">Giống câu nghe</string>
+    <string name="exam_khac_cau_nghe">Khác câu nghe</string>
+
+    <!-- Gọn chữ (bản 1.3, sau audit UI/UX): tên ngắn dạng đề, mục gập/mở -->
+    <string name="set_nghe_tu">Chọn chữ Hán</string>
+    <string name="set_nghe_dungsai">Đúng hay sai</string>
+    <string name="set_nghe_chon_cau">Chọn câu đã nghe</string>
+    <string name="set_nghe_hoi_thoai">Hội thoại</string>
+    <string name="set_doc_dien_tu">Điền từ vào câu</string>
+    <string name="set_doc_hoi_dap">Chọn câu đáp</string>
+    <string name="set_doc_doan_van">Đoạn văn ngắn</string>
+    <string name="set_viet_sap_xep">Sắp xếp thành câu</string>
+    <string name="set_viet_pinyin">Nhìn pinyin viết chữ</string>
+    <string name="set_viet_bo_phan">Bộ phận còn thiếu</string>
+    <string name="practice_meta_chua_lam">%1$s · Chưa làm</string>
+    <string name="exam_nghia_tung_tu">Nghĩa từng từ</string>
+    <string name="exam_x_tu" tools:ignore="PluralsCandidate">%1$d từ</string>
+    <string name="common_dang_mo">đang mở</string>
+    <string name="common_dang_dong">đang đóng</string>
+    <string name="unit_x_muc_tieu" tools:ignore="PluralsCandidate">%1$d mục</string>
+    <string name="unit_x_luu_y" tools:ignore="PluralsCandidate">%1$d mục</string>
+    <string name="profile_title">Hồ sơ</string>
+    <string name="profile_ten_mac_dinh">Bạn học HanPath</string>
+    <!-- Tiếng Việt không đổi dạng số nhiều ("1 ngày", "12 ngày") nên không cần plurals. -->
+    <string name="profile_tom_tat" tools:ignore="PluralsCandidate">Mục tiêu %1$s · %2$d ngày đã học</string>
+    <string name="profile_doi_anh">Đổi ảnh đại diện</string>
+    <string name="profile_chon_anh">Chọn ảnh đại diện</string>
+    <string name="profile_duong_toi">Đường tới %1$s</string>
+    <string name="profile_tien_do_muc_tieu">Đã học %1$d%% số từ tới cấp mục tiêu</string>
+    <string name="profile_thanh_tich">Thành tích</string>
+    <string name="profile_sap_mo">Sắp mở: %1$s</string>
+    <string name="profile_da_dat">Đã đạt</string>
+    <string name="profile_xem_huy_chuong">Xem huy chương %1$s</string>
+    <string name="profile_dong">Đóng</string>
+    <string name="profile_muc_tieu">Mục tiêu HSK</string>
+    <string name="profile_muc_tieu_hint">Vòng tiến độ ở đầu trang tính số từ đã học từ HSK 1 tới cấp này.</string>
+    <string name="profile_ca_nhan">Cá nhân</string>
+    <string name="profile_hoc_tap">Học tập</string>
+    <string name="profile_du_lieu">Dữ liệu</string>
+    <string name="profile_mo_ho_so">Mở hồ sơ và cài đặt</string>
+    <string name="profile_shortcut">Hồ sơ và cài đặt</string>
+    <string name="profile_shortcut_sub">Ảnh đại diện, thành tích, nhắc học</string>
+    <string name="avatar_panda">Gấu trúc</string>
+    <string name="avatar_cat">Mèo</string>
+    <string name="avatar_fox">Cáo</string>
+    <string name="avatar_rabbit">Thỏ</string>
+    <string name="avatar_tiger">Hổ</string>
+    <string name="avatar_owl">Cú</string>
+    <string name="avatar_frog">Ếch</string>
+    <string name="avatar_koala">Koala</string>
+    <string name="ach_first_word">Từ đầu tiên</string>
+    <string name="ach_first_word_desc">Học xong từ mới đầu tiên</string>
+    <string name="ach_words_100">Trăm từ</string>
+    <string name="ach_words_100_desc">Học 100 từ</string>
+    <string name="ach_words_500">Năm trăm từ</string>
+    <string name="ach_words_500_desc">Học 500 từ</string>
+    <string name="ach_streak_3">Khởi động</string>
+    <string name="ach_streak_3_desc">Học 3 ngày liên tiếp</string>
+    <string name="ach_streak_7">Trọn tuần</string>
+    <string name="ach_streak_7_desc">Học 7 ngày liên tiếp</string>
+    <string name="ach_streak_30">Bền bỉ</string>
+    <string name="ach_streak_30_desc">Học 30 ngày liên tiếp</string>
+    <string name="ach_reviews_500">Chăm ôn</string>
+    <string name="ach_reviews_500_desc">Trả lời 500 lượt ôn tập</string>
+    <string name="ach_first_exam">Thử sức</string>
+    <string name="ach_first_exam_desc">Làm xong một đề luyện thi</string>
+    <string name="ach_perfect">Tuyệt đối</string>
+    <string name="ach_perfect_desc">Đúng hết một đề luyện thi</string>
+    <string name="ach_bookmarks">Sổ tay</string>
+    <string name="ach_bookmarks_desc">Lưu 10 từ vào sổ tay</string>
+    <string name="bookmarks_hoan_tac">Hoàn tác</string>
+    <string name="bookmarks_da_xoa">Đã xoá %1$s khỏi sổ tay</string>
+    <string name="bookmarks_tra_tu">Tra từ</string>
+    <string name="progress_muc_tieu_ngan">Mục tiêu</string>
+    <string name="word_hinh_nay_la_tu_nao">Hình này là từ nào?</string>
+    <!-- Review 1.7 -->
+    <string name="page_loi_tieu_de">Chưa mở được nội dung này</string>
+    <string name="page_loi_noi_dung">Dữ liệu của trang bị lỗi hoặc chưa đọc được. Bấm Thử lại; nếu vẫn lỗi, quay lại rồi mở lại trang.</string>
+    <string name="guard_lam_tiep">Làm tiếp</string>
+    <string name="guard_thoat">Thoát</string>
+    <string name="guard_thoat_de">Thoát đề?</string>
+    <string name="guard_thoat_kiem_tra">Thoát bài kiểm tra?</string>
+    <string name="guard_noi_dung" tools:ignore="PluralsCandidate">Đã làm %1$d/%2$d câu. Thoát bây giờ thì lượt này không được lưu.</string>
+    <string name="listen_khong_nghe_duoc">Không nghe được lúc này</string>
+    <string name="listen_bo_qua_x_cau" tools:ignore="PluralsCandidate">Bỏ qua %1$d câu nghe, không tính điểm.</string>
+    <string name="chart_trong_tieu_de">Tuần này chưa có lượt ôn</string>
+    <string name="chart_trong_noi_dung">Học một bài hoặc ôn thẻ, cột của hôm nay sẽ hiện ở đây.</string>
+    <string name="chart_vao_hoc">Vào học</string>
+    <string name="today_bat_dau_bai">Bắt đầu bài %1$d</string>
+    <string name="today_bai_mo_dau">Bài mở đầu lộ trình HSK 1–3.</string>
+    <string name="profile_xem_tien_do">Xem tiến độ</string>
+    <string name="profile_xem_tien_do_sub">Biểu đồ ôn tập, từng cấp, kết quả đề</string>
+    <string name="exam_prompt_chon_tu_vua_doc">Chọn từ vừa đọc</string>
+    <string name="exam_prompt_chon_cau_vua_doc">Chọn câu vừa đọc</string>
+</resources>

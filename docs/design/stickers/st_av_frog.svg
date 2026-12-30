@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Ảnh đại diện: ếch">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M6.50,14.00 a7.5,7.5 0 1,0 15.0,0 a7.5,7.5 0 1,0 -15.0,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.50,14.00 a7.5,7.5 0 1,0 15.0,0 a7.5,7.5 0 1,0 -15.0,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.00,30.00 a19,13 0 1,0 38,0 a19,13 0 1,0 -38,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12,32 Q24,41 36,32" fill="none" stroke="#FFFCF2" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6.50,14.00 a7.5,7.5 0 1,0 15.0,0 a7.5,7.5 0 1,0 -15.0,0 Z" fill="#D8FFB3" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26.50,14.00 a7.5,7.5 0 1,0 15.0,0 a7.5,7.5 0 1,0 -15.0,0 Z" fill="#D8FFB3" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.00,30.00 a19,13 0 1,0 38,0 a19,13 0 1,0 -38,0 Z" fill="#D8FFB3" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9.80,14.00 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0 Z" fill="#FFFFFF"/>
+<path d="M29.80,14.00 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0 Z" fill="#FFFFFF"/>
+<path d="M12.20,14.50 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0 Z" fill="#1A1A1A"/>
+<path d="M32.20,14.50 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0 Z" fill="#1A1A1A"/>
+<path d="M12,32 Q24,41 36,32" fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.50,25.50 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z" fill="#AEDD7E"/>
+<path d="M26.50,25.50 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 Z" fill="#AEDD7E"/>
+<path d="M7.40,33.00 a2.6,1.6 0 1,0 5.2,0 a2.6,1.6 0 1,0 -5.2,0 Z" fill="#FF9E8A" opacity="0.8"/>
+<path d="M35.40,33.00 a2.6,1.6 0 1,0 5.2,0 a2.6,1.6 0 1,0 -5.2,0 Z" fill="#FF9E8A" opacity="0.8"/>
+</g>
+</svg>

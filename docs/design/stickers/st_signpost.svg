@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Biển chỉ đường">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M23.30,5.00 H24.70 Q26.50,5.00 26.50,6.80 V42.20 Q26.50,44.00 24.70,44.00 H23.30 Q21.50,44.00 21.50,42.20 V6.80 Q21.50,5.00 23.30,5.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7,9 H34 L40.5,15 L34,21 H7 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41,24 H14 L7.5,30 L14,36 H41 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.00,44.00 a9,2.6 0 1,0 18,0 a9,2.6 0 1,0 -18,0 Z" fill="#1A1A1A" opacity="0.18"/>
+<path d="M23.30,5.00 H24.70 Q26.50,5.00 26.50,6.80 V42.20 Q26.50,44.00 24.70,44.00 H23.30 Q21.50,44.00 21.50,42.20 V6.80 Q21.50,5.00 23.30,5.00 Z" fill="#B9783F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7,9 H34 L40.5,15 L34,21 H7 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41,24 H14 L7.5,30 L14,36 H41 Z" fill="#23C9B6" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12,15 L28,15" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+<path d="M20,30 L36,30" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+</g>
+</svg>

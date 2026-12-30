@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Nghe">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M10,30 V24 A14,14 0 0 1 38,24 V30" fill="none" stroke="#FFFCF2" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.50,23.00 H11.50 Q16.00,23.00 16.00,27.50 V35.50 Q16.00,40.00 11.50,40.00 H10.50 Q6.00,40.00 6.00,35.50 V27.50 Q6.00,23.00 10.50,23.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36.50,23.00 H37.50 Q42.00,23.00 42.00,27.50 V35.50 Q42.00,40.00 37.50,40.00 H36.50 Q32.00,40.00 32.00,35.50 V27.50 Q32.00,23.00 36.50,23.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10,30 V24 A14,14 0 0 1 38,24 V30" fill="none" stroke="#1A1A1A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.50,23.00 H11.50 Q16.00,23.00 16.00,27.50 V35.50 Q16.00,40.00 11.50,40.00 H10.50 Q6.00,40.00 6.00,35.50 V27.50 Q6.00,23.00 10.50,23.00 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36.50,23.00 H37.50 Q42.00,23.00 42.00,27.50 V35.50 Q42.00,40.00 37.50,40.00 H36.50 Q32.00,40.00 32.00,35.50 V27.50 Q32.00,23.00 36.50,23.00 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.20,26.00 H14.30 Q16.00,26.00 16.00,27.70 V35.30 Q16.00,37.00 14.30,37.00 H14.20 Q12.50,37.00 12.50,35.30 V27.70 Q12.50,26.00 14.20,26.00 Z" fill="#D9461A"/>
+<path d="M33.70,26.00 H33.80 Q35.50,26.00 35.50,27.70 V35.30 Q35.50,37.00 33.80,37.00 H33.70 Q32.00,37.00 32.00,35.30 V27.70 Q32.00,26.00 33.70,26.00 Z" fill="#D9461A"/>
+<path d="M8.8,27 V31" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Nói">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M9,8 H39 Q44,8 44,13 V29 Q44,34 39,34 H23 L13,42 L14.5,34 H9 Q4,34 4,29 V13 Q4,8 9,8 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9,8 H39 Q44,8 44,13 V29 Q44,34 39,34 H23 L13,42 L14.5,34 H9 Q4,34 4,29 V13 Q4,8 9,8 Z" fill="#23C9B6" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.30,21.00 a2.7,2.7 0 1,0 5.4,0 a2.7,2.7 0 1,0 -5.4,0 Z" fill="#FFFFFF"/>
+<path d="M21.30,21.00 a2.7,2.7 0 1,0 5.4,0 a2.7,2.7 0 1,0 -5.4,0 Z" fill="#FFFFFF"/>
+<path d="M30.30,21.00 a2.7,2.7 0 1,0 5.4,0 a2.7,2.7 0 1,0 -5.4,0 Z" fill="#FFFFFF"/>
+</g>
+</svg>

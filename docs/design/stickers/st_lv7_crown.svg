@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="HSK 7–9: vương miện">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M6,16 L15,27 L24,9 L33,27 L42,16 L38.5,37 H9.5 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.50,34.00 H36.50 Q39.00,34.00 39.00,36.50 V38.50 Q39.00,41.00 36.50,41.00 H11.50 Q9.00,41.00 9.00,38.50 V36.50 Q9.00,34.00 11.50,34.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.20,15.00 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.00,7.50 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.20,15.00 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6,16 L15,27 L24,9 L33,27 L42,16 L38.5,37 H9.5 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.50,34.00 H36.50 Q39.00,34.00 39.00,36.50 V38.50 Q39.00,41.00 36.50,41.00 H11.50 Q9.00,41.00 9.00,38.50 V36.50 Q9.00,34.00 11.50,34.00 Z" fill="#E8B800" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.20,29.00 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 Z" fill="#E8483C" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.60,31.00 a1.9,1.9 0 1,0 3.8,0 a1.9,1.9 0 1,0 -3.8,0 Z" fill="#23C9B6" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30.60,31.00 a1.9,1.9 0 1,0 3.8,0 a1.9,1.9 0 1,0 -3.8,0 Z" fill="#23C9B6" stroke="#1A1A1A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3.20,15.00 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.00,7.50 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.20,15.00 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

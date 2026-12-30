@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Sao đã đạt">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M24.00,5.50 L29.88,17.41 L43.02,19.32 L33.51,28.59 L35.76,41.68 L24.00,35.50 L12.24,41.68 L14.49,28.59 L4.98,19.32 L18.12,17.41 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.00,5.50 L29.88,17.41 L43.02,19.32 L33.51,28.59 L35.76,41.68 L24.00,35.50 L12.24,41.68 L14.49,28.59 L4.98,19.32 L18.12,17.41 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16,22 L19,21" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+</g>
+</svg>

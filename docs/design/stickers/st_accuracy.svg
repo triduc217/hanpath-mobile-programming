@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Bia và mũi tên">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M5.00,26.00 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22,26 L40,8" fill="none" stroke="#FFFCF2" stroke-width="7.3999999999999995" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40,8 L38.5,3 L35,6.5 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.199999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40,8 L45,9.5 L41.5,13 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.199999999999999" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.00,26.00 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.00,26.00 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 Z" fill="#E8483C"/>
+<path d="M14.50,26.00 a7.5,7.5 0 1,0 15.0,0 a7.5,7.5 0 1,0 -15.0,0 Z" fill="#FFFFFF"/>
+<path d="M18.50,26.00 a3.5,3.5 0 1,0 7.0,0 a3.5,3.5 0 1,0 -7.0,0 Z" fill="#E8483C"/>
+<path d="M22,26 L40,8" fill="none" stroke="#1A1A1A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40,8 L38.5,3 L35,6.5 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40,8 L45,9.5 L41.5,13 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme của cửa sổ Activity. Giao diện bên trong do HanPathTheme (Material 3 trong Compose) quyết định. -->
+    <style name="Theme.HanPath" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/paper</item>
+    </style>
+</resources>

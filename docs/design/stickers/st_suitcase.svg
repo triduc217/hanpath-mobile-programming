@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Va li">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M18,15 V10 Q18,7 21,7 H27 Q30,7 30,10 V15" fill="none" stroke="#FFFCF2" stroke-width="7.3999999999999995" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.50,14.00 H36.50 Q42.00,14.00 42.00,19.50 V35.50 Q42.00,41.00 36.50,41.00 H11.50 Q6.00,41.00 6.00,35.50 V19.50 Q6.00,14.00 11.50,14.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18,15 V10 Q18,7 21,7 H27 Q30,7 30,10 V15" fill="none" stroke="#1A1A1A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.50,14.00 H36.50 Q42.00,14.00 42.00,19.50 V35.50 Q42.00,41.00 36.50,41.00 H11.50 Q6.00,41.00 6.00,35.50 V19.50 Q6.00,14.00 11.50,14.00 Z" fill="#23C9B6" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15,14 L15,41" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33,14 L33,41" fill="none" stroke="#1A1A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.50,29.00 a4.5,4.5 0 1,0 9.0,0 a4.5,4.5 0 1,0 -9.0,0 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.80,43.00 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 Z" fill="#1A1A1A"/>
+<path d="M34.80,43.00 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 Z" fill="#1A1A1A"/>
+</g>
+</svg>

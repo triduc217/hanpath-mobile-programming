@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Túi mua sắm">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M17,19 V13 C17,7 31,7 31,13 V19" fill="none" stroke="#FFFCF2" stroke-width="7.3999999999999995" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9,17 H39 L37,43 H11 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17,19 V13 C17,7 31,7 31,13 V19" fill="none" stroke="#1A1A1A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9,17 H39 L37,43 H11 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10,23 H38" fill="none" stroke="#D9461A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.20,19.50 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0 Z" fill="#1A1A1A"/>
+<path d="M29.20,19.50 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0 Z" fill="#1A1A1A"/>
+<path d="M24.00,27.50 L25.55,30.86 L29.23,31.30 L26.51,33.82 L27.23,37.45 L24.00,35.64 L20.77,37.45 L21.49,33.82 L18.77,31.30 L22.45,30.86 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

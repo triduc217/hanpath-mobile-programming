@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Lá cờ mục tiêu">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M15,7 H39 L33.5,14.5 L39,22 H15 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14,5 L14,43" fill="none" stroke="#FFFCF2" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7.00,43.00 a7,2.6 0 1,0 14,0 a7,2.6 0 1,0 -14,0 Z" fill="#1A1A1A" opacity="0.18"/>
+<path d="M15,7 H39 L33.5,14.5 L39,22 H15 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14,5 L14,43" fill="none" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

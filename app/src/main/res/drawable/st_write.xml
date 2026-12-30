@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hình dán HanPath: Viết. Sinh từ docs/design/stickers/stickers.py, không sửa tay. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <group android:scaleX="0.86" android:scaleY="0.86" android:pivotX="24" android:pivotY="24">
+    <path android:pathData="M5,42 C12,36 18,44 26,40 S38,36 43,40"
+        android:strokeColor="#FFFCF2"
+        android:strokeWidth="7.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <group android:rotation="40" android:pivotX="24" android:pivotY="22">
+        <path android:pathData="M23.70,2.00 H24.30 Q27.50,2.00 27.50,5.20 V23.80 Q27.50,27.00 24.30,27.00 H23.70 Q20.50,27.00 20.50,23.80 V5.20 Q20.50,2.00 23.70,2.00 Z"
+        android:fillColor="#FFFCF2"
+        android:strokeColor="#FFFCF2"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <group android:rotation="40" android:pivotX="24" android:pivotY="22">
+        <path android:pathData="M21.00,26.00 H27.00 Q28.50,26.00 28.50,27.50 V29.50 Q28.50,31.00 27.00,31.00 H21.00 Q19.50,31.00 19.50,29.50 V27.50 Q19.50,26.00 21.00,26.00 Z"
+        android:fillColor="#FFFCF2"
+        android:strokeColor="#FFFCF2"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <group android:rotation="40" android:pivotX="24" android:pivotY="22">
+        <path android:pathData="M19.8,31 C19.8,36 22,41 24,44 C26,41 28.2,36 28.2,31 Z"
+        android:fillColor="#FFFCF2"
+        android:strokeColor="#FFFCF2"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <path android:pathData="M5,42 C12,36 18,44 26,40 S38,36 43,40"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <group android:rotation="40" android:pivotX="24" android:pivotY="22">
+        <path android:pathData="M23.70,2.00 H24.30 Q27.50,2.00 27.50,5.20 V23.80 Q27.50,27.00 24.30,27.00 H23.70 Q20.50,27.00 20.50,23.80 V5.20 Q20.50,2.00 23.70,2.00 Z"
+        android:fillColor="#E8B800"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <group android:rotation="40" android:pivotX="24" android:pivotY="22">
+        <path android:pathData="M22.5,9 L25.5,9"
+        android:strokeColor="#B9783F"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <group android:rotation="40" android:pivotX="24" android:pivotY="22">
+        <path android:pathData="M22.5,15 L25.5,15"
+        android:strokeColor="#B9783F"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <group android:rotation="40" android:pivotX="24" android:pivotY="22">
+        <path android:pathData="M21.00,26.00 H27.00 Q28.50,26.00 28.50,27.50 V29.50 Q28.50,31.00 27.00,31.00 H21.00 Q19.50,31.00 19.50,29.50 V27.50 Q19.50,26.00 21.00,26.00 Z"
+        android:fillColor="#FF5A1F"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <group android:rotation="40" android:pivotX="24" android:pivotY="22">
+        <path android:pathData="M19.8,31 C19.8,36 22,41 24,44 C26,41 28.2,36 28.2,31 Z"
+        android:fillColor="#1A1A1A"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    </group>
+</vector>

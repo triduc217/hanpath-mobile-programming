@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="HSK 6: đỉnh núi">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M20,42 L32,17 L46,42 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2,42 L18,12 L34,42 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18,12 L18,3" fill="none" stroke="#FFFCF2" stroke-width="7.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18,3 L27,5.5 L18,8 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.3999999999999995" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,42 L32,17 L46,42 Z" fill="#F3EEE0" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2,42 L18,12 L34,42 Z" fill="#23C9B6" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.3,21 L18,12 L22.7,21 L20.2,19.4 L18,22 L15.8,19.4 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18,12 L18,3" fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18,3 L27,5.5 L18,8 Z" fill="#E8483C" stroke="#1A1A1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8,38 C10,35 12,33.5 14,33" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Sách">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M13.00,5.00 H35.00 Q39.00,5.00 39.00,9.00 V39.00 Q39.00,43.00 35.00,43.00 H13.00 Q9.00,43.00 9.00,39.00 V9.00 Q9.00,5.00 13.00,5.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.00,5.00 H36.00 Q39.00,5.00 39.00,8.00 V36.00 Q39.00,39.00 36.00,39.00 H16.00 Q13.00,39.00 13.00,36.00 V8.00 Q13.00,5.00 16.00,5.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.00,5.00 H35.00 Q39.00,5.00 39.00,9.00 V39.00 Q39.00,43.00 35.00,43.00 H13.00 Q9.00,43.00 9.00,39.00 V9.00 Q9.00,5.00 13.00,5.00 Z" fill="#23C9B6" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16.00,5.00 H36.00 Q39.00,5.00 39.00,8.00 V36.00 Q39.00,39.00 36.00,39.00 H16.00 Q13.00,39.00 13.00,36.00 V8.00 Q13.00,5.00 16.00,5.00 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18,14 L34,14" fill="none" stroke="#CFC8B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18,20 L30,20" fill="none" stroke="#CFC8B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9,39 Q9,43 13,43 H39" fill="none" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

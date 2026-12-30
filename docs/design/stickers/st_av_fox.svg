@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Ảnh đại diện: cáo">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M6,22 L9,3 L21,13 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42,22 L39,3 L27,13 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5,22 C5,13 14,10 24,10 C34,10 43,13 43,22 C43,33 33,42 24,44 C15,42 5,33 5,22 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6,22 L9,3 L21,13 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42,22 L39,3 L27,13 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10,16 L11,8 L17,13 Z" fill="#1A1A1A" opacity="0.85"/>
+<path d="M38,16 L37,8 L31,13 Z" fill="#1A1A1A" opacity="0.85"/>
+<path d="M5,22 C5,13 14,10 24,10 C34,10 43,13 43,22 C43,33 33,42 24,44 C15,42 5,33 5,22 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8,26 C14,26 19,30 24,36 C29,30 34,26 40,26 C38,35 31,41 24,43 C17,41 10,35 8,26 Z" fill="#FFFFFF"/>
+<path d="M14.60,24.00 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0 Z" fill="#1A1A1A"/>
+<path d="M28.60,24.00 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0 Z" fill="#1A1A1A"/>
+<path d="M17.00,23.10 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0 Z" fill="#FFFFFF"/>
+<path d="M31.00,23.10 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0 Z" fill="#FFFFFF"/>
+<path d="M21.40,37.00 a2.6,2 0 1,0 5.2,0 a2.6,2 0 1,0 -5.2,0 Z" fill="#1A1A1A"/>
+</g>
+</svg>

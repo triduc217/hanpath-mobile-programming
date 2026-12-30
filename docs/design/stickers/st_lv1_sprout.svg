@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="HSK 1: mầm non">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M6,40 C10,33 38,33 42,40 Q42,43 39,43 H9 Q6,43 6,40 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24,36 C24,29 24,23 24,17" fill="none" stroke="#FFFCF2" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24,25 C16,25 9,20 8,12 C16,11 23,16 24,25 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24,19 C25,11 31,6 40,6 C40,14 33,19 24,19 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6,40 C10,33 38,33 42,40 Q42,43 39,43 H9 Q6,43 6,40 Z" fill="#B9783F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24,36 C24,29 24,23 24,17" fill="none" stroke="#1A1A1A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24,25 C16,25 9,20 8,12 C16,11 23,16 24,25 Z" fill="#23C9B6" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24,19 C25,11 31,6 40,6 C40,14 33,19 24,19 Z" fill="#23C9B6" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12,14.5 C16,16 19.5,19 22,22.5" fill="none" stroke="#14A898" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37,9 C33,10.5 29.5,13 26.5,16.5" fill="none" stroke="#14A898" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14,39 C16,37.5 19,37 21,37.2" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+</g>
+</svg>

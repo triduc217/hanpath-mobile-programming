@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Bàn tay vẫy chào">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<g transform="rotate(-38 11 32)"><path d="M11.00,22.00 H11.00 Q14.00,22.00 14.00,25.00 V33.00 Q14.00,36.00 11.00,36.00 H11.00 Q8.00,36.00 8.00,33.00 V25.00 Q8.00,22.00 11.00,22.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M17.25,9.00 H17.25 Q20.00,9.00 20.00,11.75 V30.25 Q20.00,33.00 17.25,33.00 H17.25 Q14.50,33.00 14.50,30.25 V11.75 Q14.50,9.00 17.25,9.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.75,6.00 H22.75 Q25.50,6.00 25.50,8.75 V30.25 Q25.50,33.00 22.75,33.00 H22.75 Q20.00,33.00 20.00,30.25 V8.75 Q20.00,6.00 22.75,6.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.25,6.50 H28.25 Q31.00,6.50 31.00,9.25 V30.25 Q31.00,33.00 28.25,33.00 H28.25 Q25.50,33.00 25.50,30.25 V9.25 Q25.50,6.50 28.25,6.50 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33.75,9.50 H33.75 Q36.50,9.50 36.50,12.25 V30.75 Q36.50,33.50 33.75,33.50 H33.75 Q31.00,33.50 31.00,30.75 V12.25 Q31.00,9.50 33.75,9.50 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13,20 H37 V31 C37,39 32,43 25,43 C18,43 13,39 13,31 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4,12 C3,9 4,7 6,6" fill="none" stroke="#FF5A1F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41,11 C44,13 44,16 43,18" fill="none" stroke="#FF5A1F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="rotate(-38 11 32)"><path d="M11.00,22.00 H11.00 Q14.00,22.00 14.00,25.00 V33.00 Q14.00,36.00 11.00,36.00 H11.00 Q8.00,36.00 8.00,33.00 V25.00 Q8.00,22.00 11.00,22.00 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M17.25,9.00 H17.25 Q20.00,9.00 20.00,11.75 V30.25 Q20.00,33.00 17.25,33.00 H17.25 Q14.50,33.00 14.50,30.25 V11.75 Q14.50,9.00 17.25,9.00 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.75,6.00 H22.75 Q25.50,6.00 25.50,8.75 V30.25 Q25.50,33.00 22.75,33.00 H22.75 Q20.00,33.00 20.00,30.25 V8.75 Q20.00,6.00 22.75,6.00 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.25,6.50 H28.25 Q31.00,6.50 31.00,9.25 V30.25 Q31.00,33.00 28.25,33.00 H28.25 Q25.50,33.00 25.50,30.25 V9.25 Q25.50,6.50 28.25,6.50 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33.75,9.50 H33.75 Q36.50,9.50 36.50,12.25 V30.75 Q36.50,33.50 33.75,33.50 H33.75 Q31.00,33.50 31.00,30.75 V12.25 Q31.00,9.50 33.75,9.50 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13,20 H37 V31 C37,39 32,43 25,43 C18,43 13,39 13,31 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,33 C22,35.5 27,35.5 29,33" fill="none" stroke="#E8B800" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

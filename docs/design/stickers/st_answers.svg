@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Hai bong bóng thoại">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M20,6 H40 Q44,6 44,10 V22 Q44,26 40,26 H38 L39,31 L33,26 H20 Q16,26 16,22 V10 Q16,6 20,6 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8,17 H28 Q32,17 32,21 V33 Q32,37 28,37 H16 L10,42 L11,37 H8 Q4,37 4,33 V21 Q4,17 8,17 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,6 H40 Q44,6 44,10 V22 Q44,26 40,26 H38 L39,31 L33,26 H20 Q16,26 16,22 V10 Q16,6 20,6 Z" fill="#FFD60A" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8,17 H28 Q32,17 32,21 V33 Q32,37 28,37 H16 L10,42 L11,37 H8 Q4,37 4,33 V21 Q4,17 8,17 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10,24.5 L26,24.5" fill="none" stroke="#CFC8B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10,30 L21,30" fill="none" stroke="#CFC8B8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

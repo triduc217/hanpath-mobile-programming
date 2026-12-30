@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Ảnh đại diện: gấu koala">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M0.50,17.00 a8.5,8.5 0 1,0 17.0,0 a8.5,8.5 0 1,0 -17.0,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30.50,17.00 a8.5,8.5 0 1,0 17.0,0 a8.5,8.5 0 1,0 -17.0,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.00,27.00 a16,15.5 0 1,0 32,0 a16,15.5 0 1,0 -32,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0.50,17.00 a8.5,8.5 0 1,0 17.0,0 a8.5,8.5 0 1,0 -17.0,0 Z" fill="#AAB3C0" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30.50,17.00 a8.5,8.5 0 1,0 17.0,0 a8.5,8.5 0 1,0 -17.0,0 Z" fill="#AAB3C0" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4.50,17.00 a4.5,4.5 0 1,0 9.0,0 a4.5,4.5 0 1,0 -9.0,0 Z" fill="#FF9E8A"/>
+<path d="M34.50,17.00 a4.5,4.5 0 1,0 9.0,0 a4.5,4.5 0 1,0 -9.0,0 Z" fill="#FF9E8A"/>
+<path d="M8.00,27.00 a16,15.5 0 1,0 32,0 a16,15.5 0 1,0 -32,0 Z" fill="#DDE2EA" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.30,24.00 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 Z" fill="#1A1A1A"/>
+<path d="M28.30,24.00 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 Z" fill="#1A1A1A"/>
+<path d="M17.50,23.10 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0 Z" fill="#FFFFFF"/>
+<path d="M30.50,23.10 a0.8,0.8 0 1,0 1.6,0 a0.8,0.8 0 1,0 -1.6,0 Z" fill="#FFFFFF"/>
+<path d="M24.00,27.00 H24.00 Q28.50,27.00 28.50,31.50 V33.50 Q28.50,38.00 24.00,38.00 H24.00 Q19.50,38.00 19.50,33.50 V31.50 Q19.50,27.00 24.00,27.00 Z" fill="#1A1A1A"/>
+<path d="M22,41 Q24,42 26,41" fill="none" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.30,29.50 a1,1.6 0 1,0 2,0 a1,1.6 0 1,0 -2,0 Z" fill="#FFFFFF" opacity="0.7"/>
+</g>
+</svg>

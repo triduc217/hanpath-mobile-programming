@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Viết">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M5,42 C12,36 18,44 26,40 S38,36 43,40" fill="none" stroke="#FFFCF2" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="rotate(40 24 22)"><path d="M23.70,2.00 H24.30 Q27.50,2.00 27.50,5.20 V23.80 Q27.50,27.00 24.30,27.00 H23.70 Q20.50,27.00 20.50,23.80 V5.20 Q20.50,2.00 23.70,2.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="rotate(40 24 22)"><path d="M21.00,26.00 H27.00 Q28.50,26.00 28.50,27.50 V29.50 Q28.50,31.00 27.00,31.00 H21.00 Q19.50,31.00 19.50,29.50 V27.50 Q19.50,26.00 21.00,26.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="rotate(40 24 22)"><path d="M19.8,31 C19.8,36 22,41 24,44 C26,41 28.2,36 28.2,31 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M5,42 C12,36 18,44 26,40 S38,36 43,40" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="rotate(40 24 22)"><path d="M23.70,2.00 H24.30 Q27.50,2.00 27.50,5.20 V23.80 Q27.50,27.00 24.30,27.00 H23.70 Q20.50,27.00 20.50,23.80 V5.20 Q20.50,2.00 23.70,2.00 Z" fill="#E8B800" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="rotate(40 24 22)"><path d="M22.5,9 L25.5,9" fill="none" stroke="#B9783F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="rotate(40 24 22)"><path d="M22.5,15 L25.5,15" fill="none" stroke="#B9783F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="rotate(40 24 22)"><path d="M21.00,26.00 H27.00 Q28.50,26.00 28.50,27.50 V29.50 Q28.50,31.00 27.00,31.00 H21.00 Q19.50,31.00 19.50,29.50 V27.50 Q19.50,26.00 21.00,26.00 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="rotate(40 24 22)"><path d="M19.8,31 C19.8,36 22,41 24,44 C26,41 28.2,36 28.2,31 Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

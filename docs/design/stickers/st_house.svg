@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Ngôi nhà">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M12.00,20.00 H36.00 Q38.00,20.00 38.00,22.00 V41.00 Q38.00,43.00 36.00,43.00 H12.00 Q10.00,43.00 10.00,41.00 V22.00 Q10.00,20.00 12.00,20.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3,23 Q9,22.5 13,17 L24,7 L35,17 Q39,22.5 45,23 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,29.00 H26.00 Q28.50,29.00 28.50,31.50 V40.50 Q28.50,43.00 26.00,43.00 H22.00 Q19.50,43.00 19.50,40.50 V31.50 Q19.50,29.00 22.00,29.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.00,20.00 H36.00 Q38.00,20.00 38.00,22.00 V41.00 Q38.00,43.00 36.00,43.00 H12.00 Q10.00,43.00 10.00,41.00 V22.00 Q10.00,20.00 12.00,20.00 Z" fill="#F3EEE0" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3,23 Q9,22.5 13,17 L24,7 L35,17 Q39,22.5 45,23 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.00,29.00 H26.00 Q28.50,29.00 28.50,31.50 V40.50 Q28.50,43.00 26.00,43.00 H22.00 Q19.50,43.00 19.50,40.50 V31.50 Q19.50,29.00 22.00,29.00 Z" fill="#B9783F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.00,27.00 H17.00 Q18.00,27.00 18.00,28.00 V31.00 Q18.00,32.00 17.00,32.00 H14.00 Q13.00,32.00 13.00,31.00 V28.00 Q13.00,27.00 14.00,27.00 Z" fill="#7CC8F2" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M31.00,27.00 H34.00 Q35.00,27.00 35.00,28.00 V31.00 Q35.00,32.00 34.00,32.00 H31.00 Q30.00,32.00 30.00,31.00 V28.00 Q30.00,27.00 31.00,27.00 Z" fill="#7CC8F2" stroke="#1A1A1A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25.40,36.50 a1.1,1.1 0 1,0 2.2,0 a1.1,1.1 0 1,0 -2.2,0 Z" fill="#1A1A1A"/>
+</g>
+</svg>

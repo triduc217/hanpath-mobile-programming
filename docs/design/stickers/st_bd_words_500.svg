@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Huy chương: 500 từ">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M16,31 L11,45 L17.5,42.5 L20.5,47 L25,34 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32,31 L37,45 L30.5,42.5 L27.5,47 L23,34 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.00,20.50 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16,31 L11,45 L17.5,42.5 L20.5,47 L25,34 Z" fill="#FF8C82" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32,31 L37,45 L30.5,42.5 L27.5,47 L23,34 Z" fill="#A99AFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.00,20.50 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z" fill="#DDE2EA" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.50,20.50 a12.5,12.5 0 1,0 25.0,0 a12.5,12.5 0 1,0 -25.0,0 Z" fill="#FFFFFF" stroke="#AAB3C0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.5,14 C14,10.5 16.5,8 20,6.8" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+<g transform="translate(13.44 9.94) scale(0.44)"><path d="M3,13 V39 C11,37 18,37 24,41 C30,37 37,37 45,39 V13" fill="#23C9B6" stroke="#1A1A1A" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(13.44 9.94) scale(0.44)"><path d="M24,13 C18,9 11,9 6,11 V35 C11,33 18,33 24,37 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(13.44 9.94) scale(0.44)"><path d="M24,13 C30,9 37,9 42,11 V35 C37,33 30,33 24,37 Z" fill="#F3EEE0" stroke="#1A1A1A" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(13.44 9.94) scale(0.44)"><path d="M10,17 C13,16 17,16 20,17.5" fill="none" stroke="#CFC8B8" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(13.44 9.94) scale(0.44)"><path d="M10,22 C13,21 17,21 20,22.5" fill="none" stroke="#CFC8B8" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(13.44 9.94) scale(0.44)"><path d="M10,27 C13,26 16,26 18,27" fill="none" stroke="#CFC8B8" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(13.44 9.94) scale(0.44)"><path d="M28,17.5 C31,16 35,16 38,17" fill="none" stroke="#CFC8B8" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(13.44 9.94) scale(0.44)"><path d="M28,22.5 C31,21 35,21 38,22" fill="none" stroke="#CFC8B8" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>

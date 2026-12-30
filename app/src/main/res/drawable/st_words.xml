@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hình dán HanPath: Chồng thẻ từ. Sinh từ docs/design/stickers/stickers.py, không sửa tay. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <group android:scaleX="0.86" android:scaleY="0.86" android:pivotX="24" android:pivotY="24">
+    <group android:rotation="-12" android:pivotX="22" android:pivotY="26">
+        <path android:pathData="M13.50,10.00 H30.50 Q35.00,10.00 35.00,14.50 V37.50 Q35.00,42.00 30.50,42.00 H13.50 Q9.00,42.00 9.00,37.50 V14.50 Q9.00,10.00 13.50,10.00 Z"
+        android:fillColor="#FFFCF2"
+        android:strokeColor="#FFFCF2"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <path android:pathData="M18.50,7.00 H34.50 Q39.00,7.00 39.00,11.50 V35.50 Q39.00,40.00 34.50,40.00 H18.50 Q14.00,40.00 14.00,35.50 V11.50 Q14.00,7.00 18.50,7.00 Z"
+        android:fillColor="#FFFCF2"
+        android:strokeColor="#FFFCF2"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <group android:rotation="-12" android:pivotX="22" android:pivotY="26">
+        <path android:pathData="M13.50,10.00 H30.50 Q35.00,10.00 35.00,14.50 V37.50 Q35.00,42.00 30.50,42.00 H13.50 Q9.00,42.00 9.00,37.50 V14.50 Q9.00,10.00 13.50,10.00 Z"
+        android:fillColor="#FFD60A"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+    <path android:pathData="M18.50,7.00 H34.50 Q39.00,7.00 39.00,11.50 V35.50 Q39.00,40.00 34.50,40.00 H18.50 Q14.00,40.00 14.00,35.50 V11.50 Q14.00,7.00 18.50,7.00 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path android:pathData="M21.50,17.00 H31.50 Q33.50,17.00 33.50,19.00 V25.00 Q33.50,27.00 31.50,27.00 H21.50 Q19.50,27.00 19.50,25.00 V19.00 Q19.50,17.00 21.50,17.00 Z"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path android:pathData="M26.5,12 L26.5,34"
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+</vector>

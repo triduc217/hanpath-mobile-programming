@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="Lịch có dấu tích">
+<g transform="translate(24 24) scale(0.86) translate(-24 -24)">
+<path d="M12.00,9.00 H36.00 Q42.00,9.00 42.00,15.00 V36.00 Q42.00,42.00 36.00,42.00 H12.00 Q6.00,42.00 6.00,36.00 V15.00 Q6.00,9.00 12.00,9.00 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6,15 Q6,9 12,9 H36 Q42,9 42,15 V18 H6 Z" fill="#FFFCF2" stroke="#FFFCF2" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15,5 L15,12" fill="none" stroke="#FFFCF2" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33,5 L33,12" fill="none" stroke="#FFFCF2" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12.00,9.00 H36.00 Q42.00,9.00 42.00,15.00 V36.00 Q42.00,42.00 36.00,42.00 H12.00 Q6.00,42.00 6.00,36.00 V15.00 Q6.00,9.00 12.00,9.00 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6,15 Q6,9 12,9 H36 Q42,9 42,15 V18 H6 Z" fill="#FF5A1F" stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15,5 L15,12" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33,5 L33,12" fill="none" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15,29 L21,35 L33,23" fill="none" stroke="#23C9B6" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

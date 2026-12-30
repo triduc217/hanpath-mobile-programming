@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ngôi sao đánh giá kết quả (vàng, viền mực). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M12.00,2.10 L14.84,8.69 L21.99,9.36 L16.59,14.09 L18.17,21.09 L12.00,17.43 L5.83,21.09 L7.41,14.09 L2.01,9.36 L9.16,8.69 Z" android:fillColor="#FFD60A" android:strokeColor="#1A1A1A"
+        android:strokeWidth="1.6" android:strokeLineJoin="round" />
+</vector>
